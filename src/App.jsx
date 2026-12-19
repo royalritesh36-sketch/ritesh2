@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       
-      <h1>Ritesh2</h1>
+      <h1>Ritesh</h1>
     </>
   )
 }
